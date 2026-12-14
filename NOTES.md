@@ -2,6 +2,11 @@
 
 새 기록은 맨 위에 추가합니다.
 
+## 2026-12-14 · Claude
+- `archify` 스킬 검토 후 전역 설치 (tt-a1i/archify v3.3.5)
+- 인터넷 연결: 업데이트 확인(archify.si, 데이터 전송 없음), PR 분석 시 GitHub API만 사용
+- `archify-pr`(PR 다이어그램 제안)는 설치하지 않음
+
 ## 2026-11-11 · Claude
 - 보고서 스킬 `natural-report` 제작 (개조식 단답형, AI 티 제거, 오와 열, 맑은 고딕)
 - 원본은 `.claude/skills/natural-report/`, 전역 스킬 폴더에도 설치

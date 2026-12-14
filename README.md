@@ -24,3 +24,4 @@
 | `crash-out` | 답을 스스로 반박하며 검증 (환각 방지) | 〃 |
 | `aura-farming` | AI 티 나는 디자인 금지 + 디자인 점검 | 〃 |
 | `natural-report` | 보고서를 개조식 단답형·맑은 고딕·AI 티 없이 정리 | 직접 만듦 (`.claude/skills/natural-report/`) |
+| `archify` | 아이디어·계획·코드를 인터랙티브 다이어그램(HTML)으로 | [tt-a1i/archify](https://github.com/tt-a1i/archify) (Apache-2.0) |
