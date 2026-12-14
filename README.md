@@ -5,6 +5,7 @@
 ## 구조
 
 - `.claude/skills/` — 이 프로젝트에서 Claude Code가 사용하는 스킬
+- `skills/` — claude.ai 업로드용 스킬 ZIP과 출처, 라이선스 ([skills/README.md](skills/README.md))
 
 ## 메모
 
